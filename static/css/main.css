@@ -1,0 +1,140 @@
+body {
+    font-family: "Roboto", sans-serif;
+    background: linear-gradient(135deg, #f3f4f6, #e2e8f0);
+    color: #212529;
+    height: 100vh;
+    display: flex;
+}
+
+.convert-box {
+    max-width: 700px;
+    margin: auto;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.video-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px;
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    margin-bottom: 4px;
+}
+
+.video-item img {
+    width: 90px;
+    border-radius: 6px;
+}
+
+.video-title {
+    flex: 1;
+    font-size: 0.95rem;
+    color: #fff;
+}
+
+.status-badge {
+    min-width: 90px;
+    text-align: right;
+    font-size: 0.875rem;
+}
+
+/* DARK MODE */
+@media (prefers-color-scheme: dark) {
+    body {
+        background: linear-gradient(135deg, #1e1e2f, #12121c);
+        color: #f1f1f1;
+    }
+
+    .convert-box {
+        background: #242436;
+        color: #f1f1f1;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+    }
+
+    .form-control,
+    .form-check-input,
+    .btn,
+    .input-group-text {
+        background-color: #2f2f44;
+        color: #f1f1f1;
+        border-color: #444;
+    }
+
+    .form-control::placeholder {
+        color: #aaa;
+    }
+
+    .btn-outline-secondary {
+        color: #ccc;
+        border-color: #555;
+    }
+
+    .btn-outline-secondary:hover {
+        background-color: #3a3a5a;
+        border-color: #777;
+        color: #fff;
+    }
+
+    .btn-primary {
+        background-color: #3d5afe;
+        border-color: #3d5afe;
+    }
+
+    .btn-success {
+        background-color: #00c853;
+        border-color: #00c853;
+    }
+
+    .btn-outline-primary {
+        border-color: #80d8ff;
+        color: #80d8ff;
+    }
+
+    .btn-outline-primary:hover {
+        background-color: #80d8ff;
+        color: #000;
+    }
+
+    .alert {
+        background-color: #2e2e44;
+        border-color: #444;
+        color: #eee;
+    }
+
+    .alert-info {
+        background-color: #1e3a5f;
+        color: #cce7ff;
+    }
+
+    .alert-danger {
+        background-color: #4a1c1c;
+        color: #ffb3b3;
+    }
+
+    .alert-success {
+        background-color: #1c4a2e;
+        color: #b3ffcc;
+    }
+
+    .progress {
+        background-color: #444;
+    }
+
+    .progress-bar.bg-info {
+        background-color: #00bcd4;
+    }
+
+    .progress-bar.bg-success {
+        background-color: #4caf50;
+    }
+
+    .video-item {
+        background-color: #2a2a40;
+        border: 1px solid #444;
+    }
+}

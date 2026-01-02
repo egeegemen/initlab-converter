@@ -1,0 +1,3 @@
+Django
+yt-dlp # YouTube video downloader
+ffmpeg-python # Python bindings for FFmpeg (istediğin formata çevirir)
